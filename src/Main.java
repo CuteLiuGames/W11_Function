@@ -5,7 +5,8 @@ import java.util.function.Function;
 
 public class Main {
     public static void main(String[] args) {
-         Function<Integer, Double> function = t -> t / 3.0;
-         System.out.println(function.apply(12));
+         Function<Double, Double> divideFunction = t -> t / 3.0;
+         Function<Double, Double> subtractFunction = t -> t - 2.0;
+         System.out.println(divideFunction.andThen(subtractFunction).apply(12.0));
     }
 }
